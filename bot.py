@@ -65,4 +65,4 @@ async def ip(ctx):
     await ctx.send(mensaje)
 
 
-bot.run(os.getenv("DISCORD_TOKEN"))
+bot.run(os.getenv("shared.DISCORD_TOKEN"))
