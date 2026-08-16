@@ -22,7 +22,7 @@ async def on_ready():
     actualizar_servidor.start()
 
 
-@tasks.loop(seconds=1)
+@tasks.loop(seconds=10)
 async def actualizar_servidor():
     global servidor_online
     global jugadores_online
@@ -57,8 +57,6 @@ async def ip(ctx):
         "<:Link_LC:1537841904639680563> **INFORMACIÓN SHADOW CRAFT**\n\n"
         f"> <:Java_LC:1537866166150635520> **IP:** mc.shadowcrafts.net\n"
         f"> <:Bedrock_LC:1537972700360867971> **Puerto:** Próximamente\n"
-        f"> {conectados}\n"
-        f"> {estado}\n"
         "> <:Mundo_LC:1537842816670236805> **Modalidades:** Semi Anarquico, Survival custom, Super FFA, Más proximamente."
     )
 
